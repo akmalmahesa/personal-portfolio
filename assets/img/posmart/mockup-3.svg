@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <radialGradient id="rg" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F5F8FF" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#rg)"/>
+  <rect x="60" y="60" width="320" height="380" rx="14" fill="white" opacity="0.55" stroke="#059669" stroke-opacity="0.1"/>
+  <rect x="420" y="60" width="320" height="180" rx="14" fill="white" opacity="0.55" stroke="#059669" stroke-opacity="0.1"/>
+  <rect x="420" y="260" width="320" height="180" rx="14" fill="white" opacity="0.55" stroke="#059669" stroke-opacity="0.1"/>
+  <rect x="90" y="90" width="260" height="14" rx="7" fill="#059669" opacity="0.18"/>
+  <rect x="90" y="116" width="200" height="8" rx="4" fill="#059669" opacity="0.1"/>
+  <rect x="90" y="136" width="240" height="8" rx="4" fill="#059669" opacity="0.1"/>
+  <circle cx="220" cy="300" r="60" fill="#059669" opacity="0.07"/>
+  <text x="400" y="480" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#059669" opacity="0.3">Detail — Replace with your screenshot</text>
+</svg>
