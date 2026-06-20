@@ -55,5 +55,6 @@
 </footer>
 
 <script src="<?= asset('js/main.js') ?>"></script>
+<script src="<?= asset('js/fish.js') ?>"></script>
 </body>
 </html>

@@ -25,6 +25,182 @@ require_once __DIR__ . '/includes/header.php';
 
 <!-- ═══════ HERO ═══════ -->
 <section class="hero" id="hero">
+  <!-- ── Fish Mascot ── -->
+  <div class="fish-wrap">
+    <div class="fish" id="fish">
+      <div class="fish-speech">blub blub</div>
+      <svg viewBox="0 0 120 72" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="fgBody" x1="0.1" y1="0" x2="0.8" y2="1">
+            <stop offset="0%" stop-color="#8BB8FF"/>
+            <stop offset="40%" stop-color="#6AA1FF"/>
+            <stop offset="100%" stop-color="#4D8AEE"/>
+          </linearGradient>
+          <linearGradient id="fgBelly" x1="0" y1="0.2" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgba(255,255,255,0)"/>
+            <stop offset="60%" stop-color="rgba(255,255,255,0.35)"/>
+            <stop offset="100%" stop-color="rgba(220,235,255,0.5)"/>
+          </linearGradient>
+          <linearGradient id="fgSheen" x1="0.3" y1="0" x2="0.5" y2="0.6">
+            <stop offset="0%" stop-color="rgba(255,255,255,0.28)"/>
+            <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+          </linearGradient>
+          <linearGradient id="fgFin" x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0%" stop-color="#7FADFF" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#A8CBFF" stop-opacity="0.45"/>
+          </linearGradient>
+          <linearGradient id="fgTail" x1="0.8" y1="0.2" x2="0" y2="0.8">
+            <stop offset="0%" stop-color="#6A9EFF" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#9DC2FF" stop-opacity="0.55"/>
+          </linearGradient>
+          <radialGradient id="fgEyeIris" cx="0.55" cy="0.45" r="0.5">
+            <stop offset="0%" stop-color="#2B4A7A"/>
+            <stop offset="100%" stop-color="#0E1F3D"/>
+          </radialGradient>
+        </defs>
+
+        <!-- === TAIL (two-lobed) === -->
+        <g class="fish-tail">
+          <path d="M14 36 C8 28, 2 18, -2 8 C2 14, 6 22, 10 28 C6 22, 4 14, -1 6
+                   Q4 16, 10 26" fill="url(#fgTail)"/>
+          <path d="M14 36 C8 44, 2 54, -2 64 C2 58, 6 50, 10 44 C6 50, 4 58, -1 66
+                   Q4 56, 10 46" fill="url(#fgTail)"/>
+          <path d="M10 28 Q12 36, 10 44" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="0.8"/>
+        </g>
+
+        <!-- === BODY === -->
+        <g class="fish-body">
+          <path d="
+            M16 36
+            C16 20, 28 8, 52 6
+            C68 4, 84 8, 94 18
+            C100 24, 102 30, 100 36
+            C100 38, 101 40, 100 42
+            C96 52, 84 62, 68 64
+            C48 68, 28 60, 18 48
+            C16 44, 16 40, 16 36 Z
+          " fill="url(#fgBody)"/>
+
+          <!-- Belly -->
+          <path d="
+            M26 42 C30 56, 50 64, 72 60
+            C84 56, 96 48, 98 40
+            C94 52, 80 60, 66 62
+            C46 64, 30 56, 26 42 Z
+          " fill="url(#fgBelly)"/>
+
+          <!-- Top sheen -->
+          <path d="
+            M32 14 C44 6, 68 6, 86 16
+            C78 8, 58 8, 40 12 Z
+          " fill="url(#fgSheen)"/>
+
+          <!-- Scale texture (subtle arcs) -->
+          <g opacity="0.06" fill="none" stroke="#1E3A6E" stroke-width="0.6">
+            <path d="M36 22 Q40 18, 44 22"/>
+            <path d="M46 20 Q50 16, 54 20"/>
+            <path d="M56 18 Q60 14, 64 18"/>
+            <path d="M66 20 Q70 16, 74 20"/>
+            <path d="M32 30 Q36 26, 40 30"/>
+            <path d="M42 28 Q46 24, 50 28"/>
+            <path d="M52 26 Q56 22, 60 26"/>
+            <path d="M62 28 Q66 24, 70 28"/>
+            <path d="M72 26 Q76 22, 80 26"/>
+            <path d="M38 38 Q42 34, 46 38"/>
+            <path d="M48 36 Q52 32, 56 36"/>
+            <path d="M58 34 Q62 30, 66 34"/>
+            <path d="M68 36 Q72 32, 76 36"/>
+            <path d="M34 46 Q38 42, 42 46"/>
+            <path d="M44 44 Q48 40, 52 44"/>
+            <path d="M54 42 Q58 38, 62 42"/>
+            <path d="M64 44 Q68 40, 72 44"/>
+          </g>
+
+          <!-- Body rim highlight -->
+          <path d="
+            M24 22 C32 10, 56 4, 78 10
+            C88 14, 96 22, 98 32
+          " fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.2" stroke-linecap="round"/>
+        </g>
+
+        <!-- === DORSAL (top) FIN === -->
+        <g class="fish-top-fin">
+          <path d="
+            M48 7 C50 -4, 58 -6, 68 0
+            C72 3, 72 6, 68 8
+            C62 10, 54 10, 48 7 Z
+          " fill="url(#fgFin)"/>
+          <path d="M52 4 Q58 0, 66 3" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="0.6"/>
+          <path d="M54 6 Q60 3, 64 5" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="0.5"/>
+        </g>
+
+        <!-- === VENTRAL (bottom) FIN === -->
+        <g class="fish-bottom-fin">
+          <path d="
+            M52 63 C54 72, 60 74, 66 68
+            C64 66, 60 65, 56 64
+            L52 63 Z
+          " fill="url(#fgFin)"/>
+          <path d="M55 66 Q58 70, 62 68" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+        </g>
+
+        <!-- === PECTORAL (side) FIN === -->
+        <g class="fish-side-fin">
+          <path d="
+            M46 42 C40 50, 32 54, 26 50
+            C28 48, 32 44, 36 40
+            C38 38, 42 38, 46 42 Z
+          " fill="url(#fgFin)"/>
+          <path d="M42 44 Q36 50, 30 48" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="0.5"/>
+          <path d="M40 46 Q36 50, 32 49" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.4"/>
+        </g>
+
+        <!-- === ANAL FIN (small, behind pectoral) === -->
+        <path class="fish-anal-fin" d="
+          M36 56 C38 62, 44 62, 46 58
+          C44 58, 40 58, 38 56 Z
+        " fill="url(#fgFin)" opacity="0.6"/>
+
+        <!-- === GILL === -->
+        <g class="fish-gill">
+          <path d="M72 20 C70 28, 70 38, 72 48" fill="none" stroke="#4878CC" stroke-width="1" stroke-linecap="round" opacity="0.25"/>
+          <path d="M70 22 C68 30, 68 38, 70 46" fill="none" stroke="#4878CC" stroke-width="0.6" stroke-linecap="round" opacity="0.12"/>
+        </g>
+
+        <!-- === EYE === -->
+        <g class="fish-eye">
+          <!-- Eye socket shadow -->
+          <ellipse cx="84" cy="28" rx="8.5" ry="9" fill="rgba(30,60,120,0.08)"/>
+          <!-- Eye white -->
+          <ellipse cx="84" cy="27" rx="7.5" ry="8" fill="white"/>
+          <!-- Iris -->
+          <circle cx="86" cy="27" r="5" fill="url(#fgEyeIris)"/>
+          <!-- Pupil -->
+          <circle cx="87" cy="26.5" r="2.8" fill="#060E1A"/>
+          <!-- Primary shine -->
+          <ellipse cx="89" cy="24" rx="1.8" ry="2" fill="white" opacity="0.92"/>
+          <!-- Secondary shine -->
+          <circle cx="84" cy="30" r="0.9" fill="white" opacity="0.4"/>
+          <!-- Eyelid hint (top) -->
+          <path d="M77 23 Q84 19, 91 23" fill="none" stroke="#5580BB" stroke-width="0.7" opacity="0.2"/>
+        </g>
+
+        <!-- === MOUTH === -->
+        <g class="fish-mouth">
+          <path d="M98 38 Q102 40, 100 43" fill="none" stroke="#4A72C4" stroke-width="1.3" stroke-linecap="round" opacity="0.4"/>
+          <!-- Tiny smile line -->
+          <path d="M97 42 Q99 43, 100 43" fill="none" stroke="#4A72C4" stroke-width="0.7" stroke-linecap="round" opacity="0.25"/>
+        </g>
+
+        <!-- === CHEEK BLUSH === -->
+        <ellipse cx="80" cy="38" rx="5" ry="3" fill="#FF9EC2" opacity="0.1"/>
+
+        <!-- === NOSE HIGHLIGHT === -->
+        <ellipse cx="96" cy="32" rx="3" ry="4" fill="white" opacity="0.08"/>
+      </svg>
+    </div>
+  </div>
+
   <div class="container">
     <div class="hero__inner">
       <div class="hero__orb-wrap" aria-hidden="true">
